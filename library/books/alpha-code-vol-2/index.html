@@ -69,32 +69,33 @@
           <h1 class="book-title">ALPHA CODE — O Strategos</h1>
           <p class="detail-subtitle">Dossiê de Construção</p>
           <p class="detail-author">Éric Xavier</p>
-          <p class="detail-description">O dossiê de construção. Onde o primeiro volume corta, este monta: origem, disciplina, a queda e o silêncio, o nascimento do Alpha, os cinco pilares e a execução como rebelião silenciosa. Traz juramento e linha de assinatura — porque um código que não se assina é apenas leitura.</p>
-          <div class="detail-meta"><span>Edição fechada</span><span>2026</span><span>53 páginas</span><span>Gratuito</span></div>
+          <p class="detail-description">O segundo movimento da série. Abre depois do Volume I, com cinco perguntas de verificação.</p>
+          <div class="detail-meta"><span>Edição fechada</span><span>2026</span><span>53 páginas</span><span>Acesso após o Volume I</span></div>
         </div>
       </div>
     </section>
 
-    <section class="abertura" id="abertura">
+        <section class="portao" id="acesso" data-portao="2">
       <div class="shell">
-        <p class="abertura__etiqueta" data-pt="Antes de decidires" data-en="Before you decide">Antes de decidires</p>
-        <blockquote class="abertura__texto">A partir desta página, eu faço o seguinte juramento — não a Deus, não ao autor, não a ninguém que esteja de fora. Juro a mim mesmo. Juro que não vou usar o meu passado como desculpa nem por mais um dia. Ele moldou-me. Não me governa.</blockquote>
-        <p class="abertura__fonte" data-pt="Do livro, página 3" data-en="From the book, page 3">Do livro, página 3</p>
-        <div class="abertura__acoes">
-          <a class="button" href="#leitor" data-pt="Continuar a ler" data-en="Keep reading">Continuar a ler</a>
-          <a class="button secondary" href="../../pdfs/alpha-code-vol-2.pdf" download data-pt="Descarregar PDF" data-en="Download PDF">Descarregar PDF</a>
+        <p class="portao__etiqueta" data-pt="Acesso progressivo" data-en="Progressive access">Acesso progressivo</p>
+        <h2 class="portao__titulo" data-pt="Este volume abre depois do anterior." data-en="This volume opens after the previous one.">Este volume abre depois do anterior.</h2>
+        <p class="portao__texto" data-pt="A série ALPHA CODE lê-se por ordem. Para abrir o Volume 2, lê o Volume I e responde a cinco perguntas sobre ele. Quatro certas abrem a porta." data-en="The ALPHA CODE series is read in order. To open Volume 2, read Volume I and answer five questions about it. Four correct answers open the door.">A série ALPHA CODE lê-se por ordem. Para abrir o Volume 2, lê o Volume I e responde a cinco perguntas sobre ele. Quatro certas abrem a porta.</p>
+        <div class="portao__acoes">
+          <a class="button" href="../alpha-code-vol-1/" data-ir data-pt="Ler o Volume I" data-en="Read Volume I">Ler o Volume I</a>
         </div>
+        <p class="portao__aviso" hidden></p>
+        <div class="portao__quiz" hidden></div>
       </div>
     </section>
 
-    <section class="reader-section" id="leitor">
+<section class="reader-section trancado" id="leitor" hidden>
       <div class="shell">
         <div class="reader-heading">
           <div><span class="section-kicker">Leitura online</span><h2>Começa aqui.</h2></div>
           <p>O leitor incorporado pode variar conforme o navegador. No iPhone, usa “Abrir PDF em ecrã inteiro” se preferires a visualização nativa.</p>
         </div>
         <div class="pdf-frame">
-          <iframe src="../../pdfs/alpha-code-vol-2.pdf#view=FitH" title="Leitor online do livro ALPHA CODE — O Strategos" loading="lazy"></iframe>
+          <iframe data-src="../../pdfs/alpha-code-vol-2.pdf#view=FitH" title="Leitor online do livro ALPHA CODE — O Strategos" loading="lazy"></iframe>
         </div>
         <p class="reader-fallback">Se o PDF não aparecer, <a href="../../pdfs/alpha-code-vol-2.pdf">abre a edição directamente</a>.</p>
         <aside class="legal-note"><strong>© 2026 Éric Xavier.</strong> Leitura e descarga pessoal gratuitas. A disponibilização gratuita não transfere direitos de reprodução, alteração, adaptação, distribuição ou comercialização. Qualquer outro uso exige autorização prévia e escrita do autor.</aside>
@@ -105,6 +106,7 @@
   <footer class="site-footer">
     <div class="shell footer-inner"><p>ALPHA CODE — O Strategos · Éric Xavier · ALL-ALPHA®</p><p><a href="../../">Biblioteca</a> · <a href="../../../">Site principal</a></p></div>
   </footer>
+  <script src="../../../assets/portao.js" defer></script>
   <script src="../../../assets/metricas.js" defer></script>
 </body>
 </html>
